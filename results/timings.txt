@@ -1,0 +1,4 @@
+serial N=2048 steps=500 sum=2468530.997733 time=1.8130
+omp threads=1 N=2048 steps=500 sum=2468530.997733 time=1.8602
+mpi procs=1 N=2048 steps=500 sum=2468530.997733 time=1.8704
+omp threads=2 N=2048 steps=500 sum=2468530.997733 time=2.4379

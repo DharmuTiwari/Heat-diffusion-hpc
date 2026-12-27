@@ -1,4 +1,16 @@
-serial N=2048 steps=500 sum=2468530.997733 time=1.8130
-omp threads=1 N=2048 steps=500 sum=2468530.997733 time=1.8602
-mpi procs=1 N=2048 steps=500 sum=2468530.997733 time=1.8704
-omp threads=2 N=2048 steps=500 sum=2468530.997733 time=2.4379
+serial N=128 steps=200 sum=90312.823001 time=0.0081
+omp threads=2 N=128 steps=200 sum=90312.823001 time=0.0073
+mpi procs=2 N=128 steps=200 sum=90312.823001 time=0.0034
+hybrid procs=2 threads=1 N=128 steps=200 sum=90312.823001 time=0.0035
+serial N=256 steps=560 sum=312688.307637 time=0.0305
+omp threads=2 N=256 steps=560 sum=312688.307637 time=0.0320
+mpi procs=2 N=256 steps=560 sum=312688.307637 time=0.0311
+hybrid procs=2 threads=1 N=256 steps=560 sum=312688.307637 time=0.0295
+serial N=512 steps=1000 sum=858126.934329 time=0.1891
+omp threads=2 N=512 steps=1000 sum=858126.934329 time=0.5059
+mpi procs=2 N=512 steps=1000 sum=858126.934329 time=0.2210
+hybrid procs=2 threads=1 N=512 steps=1000 sum=858126.934329 time=0.4298
+serial N=1024 steps=1000 sum=1746340.983682 time=0.8211
+omp threads=2 N=1024 steps=1000 sum=1746340.983682 time=1.6634
+mpi procs=2 N=1024 steps=1000 sum=1746340.983682 time=2.4823
+hybrid procs=2 threads=1 N=1024 steps=1000 sum=1746340.983682 time=0.9164
